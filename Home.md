@@ -1,5 +1,5 @@
 Welcome to the flowgrind wiki!
 
-* [Report a Bug](https://bugs.launchpad.net/flowgrind/+filebug)
-* Download [Tarballs](https://launchpad.net/flowgrind/+download)
-* Look at the [Doxygen Documentation](http://flowgrind.github.io/flowgrind/)
+* Website: [www.flowgrind.com](http://www.flowgrind.com)
+* Issues: [GitHub Issues](https://github.com/flowgrind/flowgrind/issues)
+* API documentation: [Doxygen](http://flowgrind.github.io/flowgrind)
