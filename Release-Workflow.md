@@ -1,26 +1,32 @@
+To release a new flowgrind version the following steps should be taken:
+
 ## Source code
-Bla
-* Update configure.ac
-* Update NEWS with milestone description from Github
-* Update debian/changelog according NEWS
+* Update configure.ac with the new version number
+* Update ./NEWS file with milestone description from Github
+* Update ./debian/changelog according with the same description
+* Create a new tag
 
-     git commit -a -m "prepare flowgrind-X.X.X"
-     git tag -s -m "tag flowgrind-X.X.X" flowgrind-X.X.X `git rev-parse HEAD`
-     git push origin flowgrind-X.X.X
+        git commit -a -m "prepare flowgrind-X.X.X"
+        git tag -s -m "tag flowgrind-X.X.X" flowgrind-X.X.X `git rev-parse HEAD`
+        git push origin flowgrind-X.X.X
 
-    ./scripts/dist.sh X.X.X
+* Create a tarball
+
+        ./scripts/dist.sh X.X.X
 
 ## Github
 * Close milestone flowgrind-X.X.X
 * Create release from new tag with milestone description as release note
 * Add tarball to release
 
-## PPA
-To create 
+## Ubuntu PPA
+* Download the newly created tarball
 
-      tar xfj flowgrind-*.tar.bz2
-      cd flowgrind-*
-      vi debian/changelog (e.g. unstable -> lucid)
-      debuild -S -sa
-      cd ..
-      dput ppa:umic-mesh/flowgrind  flowgrind_*.changes
+        tar xfj flowgrind-*.tar.bz2
+        cd flowgrind-*
+        vi debian/changelog (e.g. unstable -> lucid)
+* Build Debian package and upload it to the PPA
+
+        debuild -S -sa
+        cd ..
+        dput ppa:umic-mesh/flowgrind  flowgrind_*.changes
