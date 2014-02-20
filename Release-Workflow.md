@@ -5,7 +5,7 @@ To release a new flowgrind version the following steps should be taken:
 * Update ./NEWS file with milestone description from Github
 * Update ./debian/changelog according with the same description
 * Create a new tag
-
+ 
         git commit -a -m "prepare flowgrind-X.X.X"
         git tag -s -m "tag flowgrind-X.X.X" flowgrind-X.X.X `git rev-parse HEAD`
         git push origin flowgrind-X.X.X
