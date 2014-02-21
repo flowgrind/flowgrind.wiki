@@ -9,9 +9,19 @@ To release a new flowgrind version the following steps should be taken:
         git commit -a -m "prepare flowgrind-X.X.X"
         git tag -s -m "tag flowgrind-X.X.X" flowgrind-X.X.X `git rev-parse HEAD`
         git push origin flowgrind-X.X.X
+
 * Make release and create tarball
 
         ./scripts/make-release.sh X.X.X
+
+* Update doxgen documentation
+
+        doxygen Doxyfile
+        git checkout -b gh-pages upstream/gh-pages
+        rm -r * ./doxygen
+        cp -r ./doc/html ./doxygen
+        git -A ./doxygen
+        git commit -a -m "update doxgen documentation for flowgrind-X.X.X"
 
 ## Github
 * Close milestone flowgrind-X.X.X
