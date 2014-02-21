@@ -9,15 +9,14 @@ To release a new flowgrind version the following steps should be taken:
         git commit -a -m "prepare flowgrind-X.X.X"
         git tag -s -m "tag flowgrind-X.X.X" flowgrind-X.X.X `git rev-parse HEAD`
         git push origin flowgrind-X.X.X
+* Make release and create tarball
 
-* Create a tarball
-
-        ./scripts/dist.sh X.X.X
+        ./scripts/make-release.sh X.X.X
 
 ## Github
 * Close milestone flowgrind-X.X.X
 * Create release from new tag with milestone description as release note
-* Add tarball to release
+* Add tarball, signature and MD5 hash to release
 
 ## Ubuntu PPA
 * Download the newly created tarball
