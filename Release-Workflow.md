@@ -18,9 +18,9 @@ To release a new flowgrind version the following steps should be taken:
 
         doxygen Doxyfile
         git checkout -b gh-pages upstream/gh-pages
-        rm -r * ./doxygen
-        cp -r ./doc/html ./doxygen
-        git -A ./doxygen
+        rm -r ./doxygen/*
+        cp -r ./doc/html/* ./doxygen
+        git add ./doxygen
         git commit -a -m "update doxgen documentation for flowgrind-X.X.X"
 
 ## Github
