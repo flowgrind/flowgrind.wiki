@@ -25,7 +25,7 @@ To release a new flowgrind version the following steps should be taken:
 
 ## Github
 * Close milestone flowgrind-X.X.X
-* Create release from new tag with milestone description as release note
+* Create release from new (existing) tag with milestone description as release note
 * Add tarball, signature and MD5 hash to release
 
 ## Ubuntu PPA
