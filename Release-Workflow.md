@@ -23,6 +23,12 @@ To release a new flowgrind version the following steps should be taken:
         git add ./doxygen
         git commit -a -m "update doxgen documentation for flowgrind-X.X.X"
 
+* Update Coverity Scan
+
+        git checkout -b coverity_scan upstream/coverity_scan
+        git merge upstream/master
+        git commit -a -m "update coverity scan for flowgrind-X.X.X"
+
 ## Github
 * Close milestone flowgrind-X.X.X
 * Create release from new (existing) tag with milestone description as release note
