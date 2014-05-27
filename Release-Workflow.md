@@ -21,7 +21,7 @@ To release a new flowgrind version the following steps should be taken:
         rm -r ./doxygen/*
         cp -r ./doc/html/* ./doxygen
         git add ./doxygen
-        git commit -a -m "update doxgen documentation for flowgrind-X.X.X"
+        git commit -a -m "update doxygen documentation for flowgrind-X.X.X"
 
 * Update Coverity Scan
 
