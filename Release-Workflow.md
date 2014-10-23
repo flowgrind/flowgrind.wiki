@@ -2,7 +2,7 @@ To release a new flowgrind version the following steps should be taken:
 
 ## Source code
 * Update configure.ac with the new version number
-* Update ./NEWS file with [milestone description from Github](https://github.com/flowgrind/flowgrind/issues/milestones)
+* Update ./NEWS file with [milestone description from Github](https://github.com/flowgrind/flowgrind/milestones)
 * Update ./debian/changelog according with the same description
 * Create a new tag
 
